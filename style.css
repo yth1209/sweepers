@@ -560,3 +560,29 @@ dialog:has(.inspect)>.row{position:sticky;top:-1.55rem;background:#0b1728;z-inde
  dialog:has(.inspect)>.row{top:-.7rem}
 }
 
+
+#back.meeting{background-image:url(art/meeting.webp)}
+#back.record{background-image:url(art/record.webp)}
+.story .supervisor{background:var(--jaein) center/contain no-repeat;aspect-ratio:2/3;transform:translateX(-50%) scaleX(-1);height:152dvh;top:5dvh}
+@media(max-aspect-ratio:1/1){
+ #back.meeting,#back.record{background-position:22% center}
+ #back.meeting.isol,#back.record.isol{background-position:79% center}
+ .story .supervisor{height:118dvh;top:12dvh}
+}
+
+.story .docket{position:absolute;left:50%;top:39%;width:min(51vw,91dvw,89dvh);aspect-ratio:2.25;transform:translate(-50%,-50%);container-type:inline-size;color:#191e28;filter:drop-shadow(0 14px 26px #020817aa);pointer-events:none}
+.docket>div{position:absolute;width:49%;height:100%;padding:4cqw 3.4cqw;background:linear-gradient(125deg,#e8ded0,#fffcf0 61%,#d8cbb7);box-shadow:1px 2px 12px #20140944;transform:rotate(-5deg);font-size:2.8cqw}
+.docket .carbon{right:0;top:8%;background:linear-gradient(166deg,#cad2dc,#e5e7e8 67%,#bac4d0);transform:rotate(6deg)}
+.docket.dispatchForm .carbon{right:23.5%;transform:rotate(-4deg)}
+.docket small{font:600 2.35cqw monospace;letter-spacing:.035em}
+.docket strong{display:block;white-space:nowrap;border-block:1px solid #282a31;margin-top:2.6cqw;padding:1.7cqw 0;font-size:4.3cqw}
+.docket i{font-family:serif;font-size:3.2cqw}
+.docket b{display:block;position:absolute;right:3.8cqw;bottom:3cqw;border:double .6cqw #a04239;padding:.55cqw 1cqw;color:#a04239;transform:rotate(-12deg);font-size:3.3cqw}
+.story .docket p{margin:2.35cqw 0;font-weight:650;font-size:2.96cqw;color:#2c3644}
+.marginNote{border-left:2px solid #fba378;background:#ffffff08;padding:1em}
+.marginNote b{display:block;color:#ffb692;margin-bottom:.3em}
+@media(max-aspect-ratio:1/1){.story .docket{width:88vw;top:40%}}
+@media(prefers-reduced-motion:no-preference){.docket>div{animation:slideSheet .35s ease-out}.docket .slip{animation-delay:.1s;animation-fill-mode:backwards}@keyframes slideSheet{from{opacity:0;translate:0 -2.6rem}}}
+@media(prefers-reduced-motion:reduce){.story .closeup,.field .tetherPick i{animation:none}}
+
+.logEntries{max-height:57dvh;overflow:auto;padding-right:.7rem;overscroll-behavior:contain}
